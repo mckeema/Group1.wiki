@@ -2,5 +2,5 @@
 0. Getting Started
 1. Model and Engine
 2. APIs and Controller
-3. View UIUX
+3. [View UIUX](https://github.com/mckeema/Group1/wiki/View-UIUX)
 4. Team Roster
