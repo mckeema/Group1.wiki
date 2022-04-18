@@ -1,7 +1,7 @@
 ## Eli
 Built and programmed the sensor plate device. Figured out how to connect the sensor to iPhone using Bluetooth LE, with a custom pairing PIN. Implemented countdown timer on "Start Exercise" screen. Determined that we would not need a calibration process for the sensor.
 ## Matthew
-Collaborated with teammates to determine how to calculate displacement from raw accelerometer data. Figured out how to convert accelerometer data to format usable in Swift.
+Collaborated with teammates to determine how to calculate displacement from raw accelerometer data. Figured out how to convert accelerometer data to format usable in Swift. Calculated amount of time each task took each tester after usability testing.
 ## Ryan
 Determined how to smoothly transition between several different screens in app rather than having a single-screen app. Figured out how to implement countdown timer on "Start Exercise" screen.
 ## Jonathan
