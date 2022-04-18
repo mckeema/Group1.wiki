@@ -7,4 +7,4 @@ Determined how to smoothly transition between several different screens in app r
 ## Jonathan
 Linked relevant code to Trello cards. Helped with accelerometer-based displacement calculation
 ## Jack
-Edited demo videos. Designed many of the UI/UX mockups.
+Edited demo videos. Designed many of the UI/UX mockups. Figured out how to get graphs working correctly.
