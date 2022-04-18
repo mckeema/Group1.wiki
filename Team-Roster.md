@@ -1,9 +1,9 @@
 ## Eli
-Built and programmed the sensor plate device. Figured out how to connect the sensor to iPhone using Bluetooth LE, with a custom pairing PIN.
+Built and programmed the sensor plate device. Figured out how to connect the sensor to iPhone using Bluetooth LE, with a custom pairing PIN. Implemented countdown timer on "Start Exercise" screen.
 ## Matthew
 Collaborated with teammates to determine how to calculate displacement from raw accelerometer data.
 ## Ryan
-Determined how to smoothly transition between several different screens in app rather than having a single-screen app.
+Determined how to smoothly transition between several different screens in app rather than having a single-screen app. Figured out how to implement countdown timer on "Start Exercise" screen.
 ## Jonathan
 Linked relevant code to Trello cards. Helped with accelerometer-based displacement calculation
 ## Jack
