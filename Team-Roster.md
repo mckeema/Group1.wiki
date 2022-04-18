@@ -3,7 +3,7 @@ Built and programmed the sensor plate device. Figured out how to connect the sen
 ## Matthew
 To be added
 ## Ryan
-To be added
+Determined how to smoothly transition between several different screens in app rather than having a single-screen app.
 ## Jonathan
 Linked relevant code to Trello cards.
 ## Jack
