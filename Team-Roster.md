@@ -7,4 +7,4 @@ Determined how to smoothly transition between several different screens in app r
 ## Jonathan
 Linked relevant code to Trello cards. Helped with accelerometer-based displacement calculation as well as debugging it. Recorded MVP demo clips. Helped implement Bluetooth connection code. Figured out how to calculate workout metrics (time under tension, range of motion) using available data.
 ## Jack
-Edited demo videos. Designed many of the UI/UX mockups. Figured out how to get graphs working correctly. Implemented exercise selector on "Select Exercise" screen, converted it from separate buttons to a PickerView.
+Edited demo videos. Designed many of the UI/UX mockups. Figured out how to get graphs working correctly. Implemented exercise selector on "Select Exercise" screen, converted it from separate buttons to a UIPickerView.
