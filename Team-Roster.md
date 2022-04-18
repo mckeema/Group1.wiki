@@ -1,5 +1,5 @@
 ## Eli
-To be added
+Built and programmed the sensor plate device.
 ## Matthew
 To be added
 ## Ryan
